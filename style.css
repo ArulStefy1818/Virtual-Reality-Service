@@ -1,0 +1,340 @@
+/* =========================
+ABOUT BANNER
+========================= */
+
+.about-banner{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    background: url("about-banner.webp") center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.about-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+}
+
+.about-banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.banner-tag{
+    display: inline-block;
+    padding: 8px 18px;
+    background: transparent;
+    border: 1px solid #ff008c;
+    color: #ff008c;
+    border-radius: 30px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.about-banner-content h1{
+    font-size: 60px;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.about-banner-content p{
+    font-size: 18px;
+    color: #ddd;
+    line-height: 1.8;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .about-banner{
+        height: 60vh;
+        padding: 0 20px;
+    }
+
+    .about-banner-content h1{
+        font-size: 38px;
+    }
+
+    .about-banner-content p{
+        font-size: 15px;
+    }
+}
+
+@media(max-width:480px){
+
+    .about-banner-content h1{
+        font-size: 30px;
+    }
+
+    .about-banner-content p{
+        font-size: 14px;
+    }
+}
+
+/* =========================
+VISION & MISSION SECTION
+========================= */
+
+.vision-mission{
+    background: #000;
+    padding: 80px 8%;
+    overflow: hidden;
+}
+
+.vision-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* LEFT CONTENT */
+
+.vision-content{
+    flex: 1;
+}
+
+.vision-content h2{
+    font-size: 52px;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+/* VISION BOX */
+
+.vision-box{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+    transition: 0.4s;
+}
+
+.vision-box:hover{
+    transform: translateX(10px);
+}
+
+.vision-icon{
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#ff007f,#a100ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 22px;
+    box-shadow: 0 10px 25px rgba(255,0,128,.35);
+}
+
+.vision-text h3{
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.vision-text p{
+    color: #bdbdd1;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* PROGRESS BARS */
+
+.skill{
+    margin-top: 25px;
+}
+
+.skill-title{
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.progress-bar{
+    width: 100%;
+    height: 8px;
+    background: rgba(255,255,255,.1);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progress{
+    height: 100%;
+    border-radius: 50px;
+    position: relative;
+}
+
+.progress::after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background: rgba(255,255,255,.2);
+    animation: shine 2s infinite linear;
+}
+
+.progress1{
+    width: 98%;
+    background: linear-gradient(90deg,#ff007f,#ff4db8);
+    animation: progress1 2s ease;
+}
+
+.progress2{
+    width: 92%;
+    background: linear-gradient(90deg,#ff007f,#ff4db8);
+    animation: progress2 2s ease;
+}
+
+@keyframes progress1{
+    from{width:0;}
+    to{width:98%;}
+}
+
+@keyframes progress2{
+    from{width:0;}
+    to{width:92%;}
+}
+
+@keyframes shine{
+    from{
+        transform: translateX(-100%);
+    }
+    to{
+        transform: translateX(100%);
+    }
+}
+
+/* RIGHT IMAGE */
+
+.vision-image{
+    flex: 1;
+    text-align: center;
+}
+
+.vision-image img{
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    transition: .5s;
+    box-shadow: 0 25px 60px rgba(161,0,255,.35);
+}
+
+.vision-image img:hover{
+    transform: scale(1.05);
+}
+
+/* FLOATING ANIMATION */
+
+.vision-image{
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+
+    .vision-container{
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .vision-content h2{
+        font-size: 42px;
+        text-align: center;
+    }
+
+    .vision-content{
+        width: 100%;
+    }
+
+    .vision-image{
+        width: 100%;
+    }
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .vision-mission{
+        padding: 80px 5%;
+    }
+
+    .vision-content h2{
+        font-size: 34px;
+        text-align: center;
+    }
+
+    .vision-box{
+        gap: 15px;
+    }
+
+    .vision-icon{
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+        font-size: 18px;
+    }
+
+    .vision-text h3{
+        font-size: 18px;
+    }
+
+    .vision-text p{
+        font-size: 14px;
+    }
+
+    .vision-image img{
+        max-width: 100%;
+    }
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media(max-width:480px){
+
+    .vision-content h2{
+        font-size: 28px;
+    }
+
+    .skill-title{
+        font-size: 13px;
+    }
+
+    .vision-text p{
+        font-size: 13px;
+    }
+}

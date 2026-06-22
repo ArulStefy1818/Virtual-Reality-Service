@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #0b061d,
+        #120824,
+        #1a0830
+    );
+    overflow:hidden;
+}
+
+.error-page{
+    width:100%;
+    padding:20px;
+}
+
+.error-content{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    color:#fff;
+}
+
+.error-content h1{
+    font-size:180px;
+    line-height:1;
+    font-weight:800;
+    background:linear-gradient(
+        135deg,
+        #ff008c,
+        #8a2be2
+    );
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:float 3s ease-in-out infinite;
+}
+
+.error-content h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.error-content p{
+    color:#d8d8d8;
+    line-height:1.8;
+    margin-bottom:35px;
+    font-size:16px;
+}
+
+.error-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.home-btn,
+.back-btn{
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.4s;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.home-btn{
+    background:linear-gradient(
+        135deg,
+        #ff008c,
+        #8a2be2
+    );
+    color:#fff;
+}
+
+.back-btn{
+    background:transparent;
+    border:2px solid #ff008c;
+    color:#fff;
+}
+
+.home-btn:hover,
+.back-btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(255,0,140,.4);
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* Tablet */
+
+@media(max-width:768px){
+
+    .error-content h1{
+        font-size:120px;
+    }
+
+    .error-content h2{
+        font-size:30px;
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+    .error-content h1{
+        font-size:90px;
+    }
+
+    .error-content h2{
+        font-size:24px;
+    }
+
+    .error-content p{
+        font-size:14px;
+    }
+
+    .home-btn,
+    .back-btn{
+        width:100%;
+        justify-content:center;
+    }
+}
